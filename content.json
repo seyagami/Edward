@@ -1,0 +1,183 @@
+{
+  "defaultLanguage": "en",
+  "hero": {
+    "eyebrow": {
+      "en": "DIGITAL CREATOR / DEVELOPER",
+      "fa": "خالق دیجیتال / توسعه‌دهنده"
+    },
+    "hello": {
+      "en": "HELLO, I'M",
+      "fa": "سلام، من هستم"
+    },
+    "name": {
+      "en": "Edward",
+      "fa": "ادوارد"
+    },
+    "role": {
+      "en": "CREATIVE DEVELOPER",
+      "fa": "توسعه‌دهنده خلاق"
+    },
+    "description": {
+      "en": "I create digital experiences through design, code and imagination.",
+      "fa": "با ترکیب طراحی، برنامه‌نویسی و خلاقیت، تجربه‌های دیجیتال می‌سازم."
+    },
+    "bottomLeft": {
+      "en": "DESIGN × DEVELOPMENT",
+      "fa": "طراحی × توسعه"
+    },
+    "bottomRight": {
+      "en": "BASED ON CREATIVITY ↗",
+      "fa": "بر پایه خلاقیت ↗"
+    },
+    "scroll": {
+      "en": "EXPLORE MY WORLD",
+      "fa": "دنیای من را کشف کن"
+    }
+  },
+  "nav": {
+    "home": {
+      "en": "Home",
+      "fa": "خانه"
+    },
+    "about": {
+      "en": "About",
+      "fa": "درباره من"
+    },
+    "projects": {
+      "en": "Projects",
+      "fa": "پروژه‌ها"
+    },
+    "skills": {
+      "en": "Skills",
+      "fa": "مهارت‌ها"
+    },
+    "contact": {
+      "en": "Contact",
+      "fa": "ارتباط"
+    }
+  },
+  "pages": {
+    "home": {
+      "label": {
+        "en": "01 / HOME",
+        "fa": "۰۱ / خانه"
+      },
+      "title": {
+        "en": "Beyond the ordinary.",
+        "fa": "فراتر از معمول."
+      },
+      "text": {
+        "en": "Welcome to my digital space. Explore my creativity, experiments and selected work.",
+        "fa": "به فضای دیجیتال من خوش اومدی. خلاقیت، تجربه‌ها و پروژه‌های منتخبم رو ببین."
+      }
+    },
+    "about": {
+      "label": {
+        "en": "02 / ABOUT",
+        "fa": "۰۲ / درباره من"
+      },
+      "title": {
+        "en": "A little about me.",
+        "fa": "کمی درباره من."
+      },
+      "text": {
+        "en": "I'm Edward, a creative developer interested in programming, digital design and unique web experiences.",
+        "fa": "من ادواردم؛ به برنامه‌نویسی، طراحی دیجیتال و ساخت تجربه‌های متفاوت وب علاقه دارم."
+      }
+    },
+    "projects": {
+      "label": {
+        "en": "03 / PROJECTS",
+        "fa": "۰۳ / پروژه‌ها"
+      },
+      "title": {
+        "en": "Ideas into reality.",
+        "fa": "تبدیل ایده به واقعیت."
+      },
+      "text": {
+        "en": "A collection of personal experiments, creative websites and digital projects.",
+        "fa": "مجموعه‌ای از تجربه‌های شخصی، وب‌سایت‌های خلاقانه و پروژه‌های دیجیتال من."
+      }
+    },
+    "skills": {
+      "label": {
+        "en": "04 / SKILLS",
+        "fa": "۰۴ / مهارت‌ها"
+      },
+      "title": {
+        "en": "Design meets code.",
+        "fa": "جایی که طراحی به کد می‌رسد."
+      },
+      "text": {
+        "en": "Web Development, HTML, CSS, JavaScript, Python, UI Design and Creative Editing.",
+        "fa": "توسعه وب، HTML، CSS، JavaScript، Python، طراحی رابط کاربری و تدوین خلاقانه."
+      }
+    },
+    "contact": {
+      "label": {
+        "en": "05 / CONTACT",
+        "fa": "۰۵ / ارتباط"
+      },
+      "title": {
+        "en": "Let's create something.",
+        "fa": "بیا چیزی خلق کنیم."
+      },
+      "text": {
+        "en": "Have an interesting idea or project? Get in touch and let's make something remarkable.",
+        "fa": "ایده یا پروژه جالبی داری؟ پیام بده تا با هم یه چیز متفاوت بسازیم."
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": "p1",
+      "name": {
+        "en": "Edward Portfolio",
+        "fa": "پورتفولیوی ادوارد"
+      },
+      "category": {
+        "en": "Web Design",
+        "fa": "طراحی وب"
+      },
+      "description": {
+        "en": "A personal portfolio with a liquid-glass interface.",
+        "fa": "وب‌سایت شخصی با رابط کاربری لیکوئید گلس."
+      },
+      "url": "https://seyagami.github.io/Edward/",
+      "image": "",
+      "featured": true
+    },
+    {
+      "id": "p2",
+      "name": {
+        "en": "Liquid Glass Experiments",
+        "fa": "آزمایش‌های لیکوئید گلس"
+      },
+      "category": {
+        "en": "UI Experiment",
+        "fa": "آزمایش رابط کاربری"
+      },
+      "description": {
+        "en": "Exploring motion, depth and interactive glass effects.",
+        "fa": "بررسی حرکت، عمق و افکت‌های شیشه‌ای تعاملی."
+      },
+      "url": "",
+      "image": "",
+      "featured": true
+    }
+  ],
+  "footer": {
+    "left": {
+      "en": "© 2026 EDWARD",
+      "fa": "© ۲۰۲۶ ادوارد"
+    },
+    "middle": {
+      "en": "CRAFTED WITH PRECISION & CREATIVITY",
+      "fa": "ساخته‌شده با دقت و خلاقیت"
+    },
+    "panel": {
+      "en": "DESIGNED BY EDWARD",
+      "fa": "طراحی‌شده توسط ادوارد"
+    }
+  }
+}
