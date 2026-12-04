@@ -164,6 +164,24 @@
       "url": "",
       "image": "",
       "featured": true
+    },
+    {
+      "id": "pr1796395485740",
+      "name": {
+        "en": "Neural Core",
+        "fa": "هسته عصبی"
+      },
+      "category": {
+        "en": "Web Development",
+        "fa": "توسعه وب"
+      },
+      "description": {
+        "en": "A modern Ai-powered web application built with advanced technologies",
+        "fa": "یک اپلیکیشن وب مدرن مبتنی بر هوش مصنوعی که با استفاده از فناوری های پیشرفته توسعه داده شده "
+      },
+      "url": "https://seyagami.github.io/Edward/",
+      "image": "",
+      "featured": true
     }
   ],
   "footer": {
